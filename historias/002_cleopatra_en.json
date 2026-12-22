@@ -1,0 +1,202 @@
+{
+ "id": "002",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #002",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "head": "CLOSER TO THE MOON THAN TO THE PYRAMIDS",
+   "hl": [
+    "MOON"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "@pyramid",
+     "👑",
+     "🚀"
+    ],
+    "label": "Cleopatra"
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "Sounds impossible, but do the math.",
+   "head": "DO THE MATH",
+   "hl": [
+    "MATH"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🧮"
+    ]
+   }
+  },
+  {
+   "text": "The Great Pyramid of Giza was finished around 2560 BC.",
+   "head": "THE GREAT PYRAMID",
+   "hl": [
+    "PYRAMID"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "card",
+    "title": "2560 BC",
+    "sub": "Great Pyramid of Giza, Egypt",
+    "e": "@pyramid",
+    "chips": [
+     "over 4,500 years ago"
+    ]
+   }
+  },
+  {
+   "text": "Cleopatra died in 30 BC. That's more than two thousand five hundred years later.",
+   "head": "2,500+ YEARS LATER",
+   "hl": [
+    "2,500+"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "timeline",
+    "show": 2,
+    "points": [
+     {
+      "pos": 0,
+      "e": "@pyramid",
+      "year": "2560 BC",
+      "label": "Great Pyramid",
+      "c": "#FFF35C"
+     },
+     {
+      "pos": 0.559,
+      "e": "👑",
+      "year": "30 BC",
+      "label": "Cleopatra",
+      "c": "#FF9CC2"
+     },
+     {
+      "pos": 1,
+      "e": "🚀",
+      "year": "1969",
+      "label": "Apollo 11",
+      "c": "#7CF2C9"
+     }
+    ],
+    "gaps": [
+     {
+      "a": 0,
+      "b": 1,
+      "t": "2,500+ years"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "t": "under 2,000",
+      "c": "#7CF2C9"
+     }
+    ]
+   }
+  },
+  {
+   "text": "And from Cleopatra to 1969, when Apollo 11 landed on the Moon, it's less than two thousand.",
+   "head": "TO THE MOON: UNDER 2,000",
+   "hl": [
+    "2,000"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "timeline",
+    "show": 3,
+    "points": [
+     {
+      "pos": 0,
+      "e": "@pyramid",
+      "year": "2560 BC",
+      "label": "Great Pyramid",
+      "c": "#FFF35C"
+     },
+     {
+      "pos": 0.559,
+      "e": "👑",
+      "year": "30 BC",
+      "label": "Cleopatra",
+      "c": "#FF9CC2"
+     },
+     {
+      "pos": 1,
+      "e": "🚀",
+      "year": "1969",
+      "label": "Apollo 11",
+      "c": "#7CF2C9"
+     }
+    ],
+    "gaps": [
+     {
+      "a": 0,
+      "b": 1,
+      "t": "2,500+ years"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "t": "under 2,000",
+      "c": "#7CF2C9"
+     }
+    ]
+   }
+  },
+  {
+   "text": "To her, the pyramids were already older than the Roman Empire is to us.",
+   "head": "ANCIENT HISTORY, EVEN FOR HER",
+   "hl": [
+    "HER"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "👑",
+     "🏛️"
+    ],
+    "label": "pyramids > Roman Empire"
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "And it gets weirder: when the pyramids were built, woolly mammoths were still alive on an Arctic island.",
+   "head": "MAMMOTHS WERE STILL ALIVE",
+   "hl": [
+    "MAMMOTHS"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦣",
+     "@pyramid"
+    ],
+    "label": "Wrangel Island, Arctic"
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "History is longer than it feels. Follow for the next fact.",
+   "head": "HISTORY IS LONGER",
+   "hl": [
+    "LONGER"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "📜"
+    ]
+   }
+  }
+ ]
+}

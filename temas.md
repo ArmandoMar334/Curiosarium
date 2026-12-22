@@ -1,7 +1,7 @@
 # Curiosarium topics (English)
 
-1. The axolotl can regrow parts of its brain (done: video #001)
-2. Cleopatra lived closer to the Moon landing than to the Great Pyramid
+1. The axolotl can regrow parts of its brain (done: #001, posted Dec 22)
+2. Cleopatra lived closer to the Moon landing than to the Great Pyramid (in progress: #002)
 3. There are more trees on Earth than stars in the Milky Way
 4. The Aztecs used cacao beans as money
 5. Octopuses have three hearts and blue blood
