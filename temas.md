@@ -1,0 +1,12 @@
+# Curiosarium topics (English)
+
+1. The axolotl can regrow parts of its brain (done: video #001)
+2. Cleopatra lived closer to the Moon landing than to the Great Pyramid
+3. There are more trees on Earth than stars in the Milky Way
+4. The Aztecs used cacao beans as money
+5. Octopuses have three hearts and blue blood
+6. A day on Venus is longer than its year
+7. Sharks are older than trees
+8. Bananas are berries, strawberries are not
+9. The Eiffel Tower grows up to 15 cm in summer
+10. Why chili peppers burn us but not birds

@@ -1,0 +1,221 @@
+{
+ "id": "001",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #001",
+ "rate": 2.7,
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "This little guy can regrow parts of its own brain.",
+   "head": "IT CAN REGROW ITS OWN BRAIN",
+   "hl": [
+    "BRAIN"
+   ],
+   "bg": "#FFD23F",
+   "accent": "#FF9CC2",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🧠"
+    ]
+   }
+  },
+  {
+   "text": "And in the wild, it lives in only one place on Earth: Mexico.",
+   "head": "IT ONLY LIVES IN MEXICO",
+   "hl": [
+    "MEXICO"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🇲🇽"
+    ],
+    "label": "Xochimilco, Mexico City",
+    "labelColor": "#FFF35C"
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "It's the axolotl.",
+   "head": "MEET THE AXOLOTL",
+   "hl": [
+    "AXOLOTL"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "axolotl",
+    "scale": 1.4
+   }
+  },
+  {
+   "text": "If it loses a leg, it grows a brand new one, with bones, muscles and nerves. And not a single scar.",
+   "head": "IT GROWS A NEW LEG",
+   "hl": [
+    "NEW"
+   ],
+   "bg": "#B8F28B",
+   "vis": {
+    "type": "axolotl",
+    "regrow": [
+     0.6,
+     2.6
+    ],
+    "labels": [
+     {
+      "t": "NO SCAR!",
+      "x": 230,
+      "y": 330,
+      "r": -0.08,
+      "c": "#FFF35C"
+     }
+    ]
+   }
+  },
+  {
+   "text": "And it's not just legs. It can regrow its tail, its spinal cord, parts of its heart... and yes, parts of its brain.",
+   "head": "TAIL, SPINE, HEART… AND BRAIN!",
+   "hl": [
+    "BRAIN!"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦴",
+     "🫀",
+     "🧠"
+    ],
+    "label": "they all grow back",
+    "labelColor": "#fff"
+   }
+  },
+  {
+   "text": "That's why scientists study it so much. Its DNA is about ten times bigger than ours.",
+   "head": "ITS DNA IS 10X BIGGER THAN OURS",
+   "hl": [
+    "10X"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "bars",
+    "unit": "x",
+    "items": [
+     {
+      "label": "YOU",
+      "v": 1,
+      "e": "🧍",
+      "c": "#fff"
+     },
+     {
+      "label": "AXOLOTL",
+      "v": 10,
+      "e": "🧬",
+      "c": "#FF9CC2"
+     }
+    ]
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "And here's the weirdest part: it never really grows up. It stays a baby its whole life.",
+   "head": "IT STAYS A BABY FOREVER",
+   "hl": [
+    "BABY"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🍼"
+    ]
+   }
+  },
+  {
+   "text": "Those feathery things on its head are gills, for breathing underwater.",
+   "head": "THOSE FEATHERS ARE GILLS",
+   "hl": [
+    "GILLS"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "axolotl",
+    "glow": true,
+    "labels": [
+     {
+      "t": "GILLS",
+      "x": -250,
+      "y": -330,
+      "r": -0.06,
+      "c": "#FFF35C"
+     },
+     {
+      "t": "to breathe",
+      "x": 250,
+      "y": 340,
+      "r": 0.05,
+      "c": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Its name comes from Nahuatl, the language of the Aztecs. It's linked to Xolotl, a god who, legend says, hid in the water as an axolotl so he wouldn't be sacrificed.",
+   "head": "ITS NAME IS AZTEC",
+   "hl": [
+    "AZTEC"
+   ],
+   "bg": "#B8F28B",
+   "vis": {
+    "type": "card",
+    "title": "XÓLOTL",
+    "sub": "the god from the legend",
+    "e": "🌊",
+    "chips": [
+     "atl = water",
+     "hid in the water"
+    ]
+   }
+  },
+  {
+   "tag": "[serious]",
+   "text": "But there's a problem. In the canals of Xochimilco, back in 1998 there were about six thousand per square kilometer. By 2014, researchers found only thirty five.",
+   "head": "FROM 6,000 TO JUST 35",
+   "hl": [
+    "35"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "counter",
+    "from": 6000,
+    "to": 35,
+    "label": "axolotls per km² in Xochimilco",
+    "years": [
+     "1998",
+     "2014"
+    ],
+    "at_word": "2014",
+    "end_word": "five"
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "That's why it's now on Mexico's fifty peso bill. Check your wallet next time you're there.",
+   "head": "IT'S ON MEXICO'S $50 BILL",
+   "hl": [
+    "$50"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "bill",
+    "value": "50",
+    "emoji": [
+     "👀",
+     "💸"
+    ]
+   }
+  }
+ ]
+}
