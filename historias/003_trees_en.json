@@ -1,0 +1,169 @@
+{
+ "id": "003",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #003",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "There are more trees on Earth than stars in our entire galaxy.",
+   "head": "MORE TREES THAN STARS",
+   "hl": [
+    "STARS"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🌳",
+     "✨",
+     "🌌"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "A team at Yale University counted them using satellite images and measurements on the ground.",
+   "head": "THEY COUNTED THEM",
+   "hl": [
+    "COUNTED"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🛰️",
+     "🌲"
+    ],
+    "label": "Yale · Nature journal, 2015"
+   }
+  },
+  {
+   "text": "The result: about three trillion trees. A three with twelve zeros.",
+   "head": "3 TRILLION TREES",
+   "hl": [
+    "3"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "card",
+    "title": "3 trillion",
+    "sub": "3,000,000,000,000 trees",
+    "e": "🌳",
+    "chips": [
+     "a 3 with 12 zeros"
+    ]
+   }
+  },
+  {
+   "text": "Astronomers estimate the Milky Way has between one hundred and four hundred billion stars.",
+   "head": "THE MILKY WAY",
+   "hl": [
+    "MILKY"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🌌"
+    ],
+    "label": "100 to 400 billion stars"
+   }
+  },
+  {
+   "text": "Even with the highest number, that's more than seven trees for every star.",
+   "head": "7 TREES PER STAR",
+   "hl": [
+    "7"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "bars",
+    "unit": "",
+    "items": [
+     {
+      "label": "STARS",
+      "v": 400,
+      "e": "✨",
+      "c": "#fff"
+     },
+     {
+      "label": "TREES",
+      "v": 3040,
+      "e": "🌳",
+      "c": "#7CF2C9"
+     }
+    ]
+   }
+  },
+  {
+   "text": "That works out to about four hundred twenty-two trees for every person on the planet.",
+   "head": "422 PER PERSON",
+   "hl": [
+    "422"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "card",
+    "title": "422",
+    "sub": "trees per person",
+    "e": "🧍",
+    "chips": [
+     "from the same study"
+    ]
+   }
+  },
+  {
+   "tag": "[serious]",
+   "text": "But here's the bad news: since the start of human civilization, the number of trees has dropped by almost half.",
+   "head": "ALMOST HALF GONE",
+   "hl": [
+    "HALF"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "counter",
+    "from": 100,
+    "to": 54,
+    "label": "% of trees left",
+    "years": [
+     "before",
+     "today"
+    ],
+    "at_word": "dropped",
+    "end_word": "half."
+   }
+  },
+  {
+   "text": "And we lose more than fifteen billion every year.",
+   "head": "15 BILLION A YEAR",
+   "hl": [
+    "15"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🪓",
+     "🌲"
+    ],
+    "label": "every year"
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So next time you look up at the stars, think about the trees. Follow for the next fact.",
+   "head": "THINK ABOUT THE TREES",
+   "hl": [
+    "TREES"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🌳"
+    ]
+   }
+  }
+ ]
+}
