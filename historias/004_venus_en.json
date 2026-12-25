@@ -1,0 +1,150 @@
+{
+ "id": "004",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #004",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "On Venus, a day lasts longer than a year.",
+   "head": "A DAY LONGER THAN A YEAR",
+   "hl": [
+    "YEAR"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "⏳",
+     "☀️"
+    ],
+    "label": "Venus"
+   }
+  },
+  {
+   "text": "Venus takes about two hundred twenty-five Earth days to go once around the Sun. That's its year.",
+   "head": "ITS YEAR: 225 DAYS",
+   "hl": [
+    "225"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "card",
+    "title": "225 days",
+    "sub": "one trip around the Sun",
+    "e": "☀️",
+    "chips": [
+     "1 year on Venus"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "But spinning once on its axis takes about two hundred forty-three days.",
+   "head": "ITS SPIN: 243 DAYS",
+   "hl": [
+    "243"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "card",
+    "title": "243 days",
+    "sub": "one spin on its axis",
+    "e": "🔄",
+    "chips": [
+     "1 day on Venus"
+    ]
+   }
+  },
+  {
+   "text": "So the planet finishes its year before it finishes a single spin.",
+   "head": "THE SPIN WINS",
+   "hl": [
+    "SPIN"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "bars",
+    "unit": "",
+    "items": [
+     {
+      "label": "YEAR",
+      "v": 225,
+      "e": "☀️",
+      "c": "#fff"
+     },
+     {
+      "label": "SPIN",
+      "v": 243,
+      "e": "🔄",
+      "c": "#FF9CC2"
+     }
+    ]
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "And it gets weirder: Venus spins the opposite way from Earth and almost every other planet.",
+   "head": "IT SPINS BACKWARDS",
+   "hl": [
+    "BACKWARDS"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🔄",
+     "🌍"
+    ],
+    "label": "opposite to Earth"
+   }
+  },
+  {
+   "text": "That's why the Sun there rises in the west and sets in the east.",
+   "head": "THE SUN RISES IN THE WEST",
+   "hl": [
+    "WEST"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🌅",
+     "⬅️"
+    ],
+    "label": "rises in the west"
+   }
+  },
+  {
+   "text": "And even though Mercury is closer to the Sun, Venus is the hottest planet in the solar system. Lead would melt there.",
+   "head": "THE HOTTEST PLANET",
+   "hl": [
+    "HOTTEST"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🔥",
+     "🌡️"
+    ],
+    "label": "lead would melt"
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "An endless day, a backwards Sun and heat that melts metal. Follow for the next fact.",
+   "head": "A BACKWARDS PLANET",
+   "hl": [
+    "BACKWARDS"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🌅"
+    ]
+   }
+  }
+ ]
+}

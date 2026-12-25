@@ -5,7 +5,7 @@
 3. There are more trees on Earth than stars in the Milky Way (done: #003, Dec 23 4 PM)
 4. The Aztecs used cacao beans as money
 5. Octopuses have three hearts and blue blood
-6. A day on Venus is longer than its year
+6. A day on Venus is longer than its year (done: #004, ready Dec 25)
 7. Sharks are older than trees
 8. Bananas are berries, strawberries are not
 9. The Eiffel Tower grows up to 15 cm in summer
