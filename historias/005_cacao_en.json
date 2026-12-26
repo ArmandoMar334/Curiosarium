@@ -1,0 +1,149 @@
+{
+ "id": "005",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #005",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "There was a time in Mexico when money really did grow on trees.",
+   "head": "MONEY GREW ON TREES",
+   "hl": [
+    "TREES"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🌳",
+     "💰"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "The Aztecs used cacao beans as coins.",
+   "head": "CACAO BEANS AS COINS",
+   "hl": [
+    "CACAO"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🫘",
+     "🪙"
+    ],
+    "label": "cacao = money"
+   }
+  },
+  {
+   "text": "About thirty beans could buy you a rabbit.",
+   "head": "30 BEANS = 1 RABBIT",
+   "hl": [
+    "30"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "card",
+    "title": "30 beans",
+    "sub": "= one rabbit",
+    "e": "🐇",
+    "chips": [
+     "in Aztec markets"
+    ]
+   }
+  },
+  {
+   "text": "And in the fifteen hundreds, a turkey cost about one hundred.",
+   "head": "A TURKEY: 100",
+   "hl": [
+    "100"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "bars",
+    "unit": "",
+    "items": [
+     {
+      "label": "RABBIT",
+      "v": 30,
+      "e": "🐇",
+      "c": "#fff"
+     },
+     {
+      "label": "TURKEY",
+      "v": 100,
+      "e": "🦃",
+      "c": "#FF9CC2"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Conquered towns even paid tribute to Aztec rulers in cacao.",
+   "head": "TRIBUTE IN CACAO",
+   "hl": [
+    "CACAO"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "👑",
+     "🫘"
+    ],
+    "label": "tribute"
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "And because it was money, there were counterfeiters too.",
+   "head": "THERE WERE COUNTERFEITERS",
+   "hl": [
+    "COUNTERFEITERS"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🕵️",
+     "🫘"
+    ]
+   }
+  },
+  {
+   "text": "They hollowed out the beans and filled them with sand or mud so they looked real.",
+   "head": "FILLED WITH SAND",
+   "hl": [
+    "SAND"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "card",
+    "title": "FAKE",
+    "sub": "cacao outside, sand inside",
+    "e": "🫘",
+    "chips": [
+     "outside: cacao",
+     "inside: sand"
+    ]
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So next time you eat chocolate, remember you're eating money. Follow for the next fact.",
+   "head": "YOU'RE EATING MONEY",
+   "hl": [
+    "MONEY"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🍫"
+    ]
+   }
+  }
+ ]
+}
