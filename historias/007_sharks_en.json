@@ -1,0 +1,151 @@
+{
+ "id": "007",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #007",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "Sharks are older than trees.",
+   "head": "OLDER THAN TREES",
+   "hl": [
+    "TREES"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦈",
+     "🌳"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "The oldest shark scales we've found are about four hundred fifty million years old.",
+   "head": "450 MILLION YEARS",
+   "hl": [
+    "450"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "card",
+    "title": "450 MILLION",
+    "sub": "years old: the oldest shark scales",
+    "e": "🦈",
+    "chips": [
+     "denticles",
+     "fossils"
+    ]
+   }
+  },
+  {
+   "text": "The first true tree, Archaeopteris, showed up about three hundred eighty five million years ago.",
+   "head": "FIRST TREE: 385",
+   "hl": [
+    "385"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "timeline",
+    "points": [
+     {
+      "pos": 0,
+      "e": "🦈",
+      "year": "450 Mya",
+      "label": "Sharks",
+      "c": "#4CC9F0"
+     },
+     {
+      "pos": 1,
+      "e": "🌳",
+      "year": "385 Mya",
+      "label": "First tree",
+      "c": "#7CF2C9"
+     }
+    ],
+    "gaps": [
+     {
+      "a": 0,
+      "b": 1,
+      "t": "65 million years"
+     }
+    ]
+   }
+  },
+  {
+   "text": "So for about sixty five million years, there were sharks in the sea and not a single tree on land.",
+   "head": "ZERO TREES",
+   "hl": [
+    "ZERO"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "bars",
+    "unit": " Mya",
+    "items": [
+     {
+      "label": "TREES",
+      "v": 385,
+      "e": "🌳",
+      "c": "#fff"
+     },
+     {
+      "label": "SHARKS",
+      "v": 450,
+      "e": "🦈",
+      "c": "#FF9CC2"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Since then they've survived five mass extinctions, each one wiping out more than three quarters of all species.",
+   "head": "5 MASS EXTINCTIONS",
+   "hl": [
+    "5"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "card",
+    "title": "5 EXTINCTIONS",
+    "sub": "and still here",
+    "e": "🌋",
+    "chips": [
+     "75%+ of species gone"
+    ]
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "They were swimming around long before the first dinosaurs.",
+   "head": "BEFORE DINOSAURS",
+   "hl": [
+    "DINOSAURS"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦈",
+     "🦖"
+    ]
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So next time you see a shark, remember its family was here before forests. Follow for the next fact.",
+   "head": "BEFORE FORESTS",
+   "hl": [
+    "FORESTS"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🦈"
+    ]
+   }
+  }
+ ]
+}

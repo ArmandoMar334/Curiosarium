@@ -1,0 +1,132 @@
+{
+ "id": "008",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #008",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "For decades, textbooks said your body has ten bacteria for every human cell.",
+   "head": "10 BACTERIA PER CELL?",
+   "hl": [
+    "10"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦠",
+     "📚"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "That number came from a rough estimate in 1972, and it was wrong.",
+   "head": "A 1972 ESTIMATE",
+   "hl": [
+    "1972"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "card",
+    "title": "1972",
+    "sub": "a guess that didn't add up",
+    "e": "🧮",
+    "chips": [
+     "old estimate"
+    ]
+   }
+  },
+  {
+   "text": "In 2016, scientists at the Weizmann Institute in Israel counted again.",
+   "head": "THEY RECOUNTED",
+   "hl": [
+    "RECOUNTED"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🔬",
+     "🦠"
+    ],
+    "label": "Weizmann Institute"
+   }
+  },
+  {
+   "text": "They got about thirty trillion human cells, and almost forty trillion bacteria.",
+   "head": "30 VS 39",
+   "hl": [
+    "39"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "bars",
+    "unit": "T",
+    "items": [
+     {
+      "label": "YOUR CELLS",
+      "v": 30,
+      "e": "🧍",
+      "c": "#fff"
+     },
+     {
+      "label": "BACTERIA",
+      "v": 39,
+      "e": "🦠",
+      "c": "#FF9CC2"
+     }
+    ]
+   }
+  },
+  {
+   "text": "That's close to one to one.",
+   "head": "ABOUT 1 TO 1",
+   "hl": [
+    "1 TO 1"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "card",
+    "title": "1.3 : 1",
+    "sub": "nearly even",
+    "e": "⚖️",
+    "chips": [
+     "not 10 to 1"
+    ]
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "And since most of them live in your gut, every trip to the bathroom can tip the count back in favor of your own cells.",
+   "head": "THE BATHROOM FLIPS IT",
+   "hl": [
+    "BATHROOM"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🚽",
+     "📉"
+    ]
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So for a little while, you're more human than bacteria. Follow for the next fact.",
+   "head": "MORE HUMAN THAN BACTERIA",
+   "hl": [
+    "HUMAN"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🦠"
+    ]
+   }
+  }
+ ]
+}

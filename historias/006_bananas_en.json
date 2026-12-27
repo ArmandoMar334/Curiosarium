@@ -1,0 +1,129 @@
+{
+ "id": "006",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #006",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "A banana is a berry. A strawberry isn't.",
+   "head": "BANANAS ARE BERRIES",
+   "hl": [
+    "BERRIES"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🍌",
+     "🍓"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "To a botanist, a berry is a fleshy fruit that grows from one flower with one ovary, and has several seeds.",
+   "head": "WHAT'S A BERRY?",
+   "hl": [
+    "BERRY"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "card",
+    "title": "BERRY",
+    "sub": "1 flower, 1 ovary",
+    "e": "🌸",
+    "chips": [
+     "fleshy fruit",
+     "several seeds"
+    ]
+   }
+  },
+  {
+   "text": "Bananas check every box. Their seeds are the tiny black dots in the middle.",
+   "head": "BANANA CHECKS OUT",
+   "hl": [
+    "BANANA"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "card",
+    "title": "BANANA ✓",
+    "sub": "a true berry",
+    "e": "🍌",
+    "chips": [
+     "1 ovary",
+     "seeds inside"
+    ]
+   }
+  },
+  {
+   "text": "A strawberry comes from a flower with many ovaries, and the dots on the outside are tiny fruits, each with its own seed.",
+   "head": "THE STRAWBERRY CHEATS",
+   "hl": [
+    "STRAWBERRY"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🍓",
+     "🔍"
+    ],
+    "label": "many ovaries"
+   }
+  },
+  {
+   "text": "So strawberries aren't berries, and neither are raspberries.",
+   "head": "NOT BERRIES",
+   "hl": [
+    "NOT"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🍓",
+     "❌"
+    ],
+    "label": "strawberry and raspberry"
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "But tomatoes, grapes, kiwis, eggplants and even watermelons are.",
+   "head": "THESE ARE BERRIES",
+   "hl": [
+    "BERRIES"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "card",
+    "title": "BERRIES",
+    "sub": "believe it or not",
+    "e": "🍉",
+    "chips": [
+     "tomato",
+     "grape",
+     "kiwi",
+     "eggplant"
+    ]
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So your banana smoothie is technically a berry smoothie. Follow for the next fact.",
+   "head": "BERRY SMOOTHIE",
+   "hl": [
+    "BERRY"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🍌"
+    ]
+   }
+  }
+ ]
+}
