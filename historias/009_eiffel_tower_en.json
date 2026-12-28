@@ -1,0 +1,125 @@
+{
+ "id": "009",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #009",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "The Eiffel Tower moves with the Sun.",
+   "head": "THE EIFFEL TOWER MOVES",
+   "hl": [
+    "MOVES"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "@eiffel",
+     "☀️"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "It's made of iron, and iron stretches in the heat and shrinks in the cold.",
+   "head": "IRON STRETCHES",
+   "hl": [
+    "IRON"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "card",
+    "title": "IRON",
+    "sub": "changes with temperature",
+    "e": "🔥",
+    "chips": [
+     "heat: stretches",
+     "cold: shrinks"
+    ]
+   }
+  },
+  {
+   "text": "In summer it gains a few millimeters of height, and in winter it loses them again.",
+   "head": "A FEW MILLIMETERS",
+   "hl": [
+    "MILLIMETERS"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "☀️",
+     "❄️"
+    ],
+    "label": "taller in summer"
+   }
+  },
+  {
+   "text": "And on a sunny day, the Sun heats one of its four sides more than the others.",
+   "head": "ONE SIDE HEATS UP",
+   "hl": [
+    "ONE SIDE"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "card",
+    "title": "1 OF 4 SIDES",
+    "sub": "gets the sun",
+    "e": "☀️",
+    "chips": [
+     "that side stretches more"
+    ]
+   }
+  },
+  {
+   "text": "That side stretches a bit more, so the tower leans the other way, away from the Sun.",
+   "head": "IT LEANS",
+   "hl": [
+    "LEANS"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "@eiffel",
+     "↩️"
+    ],
+    "label": "away from the Sun"
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "As the Sun moves across the sky, the top traces a circle about fifteen centimeters wide.",
+   "head": "A 15 CM CIRCLE",
+   "hl": [
+    "15 CM"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "card",
+    "title": "15 cm",
+    "sub": "the circle the top traces",
+    "e": "🔄",
+    "chips": [
+     "invisible to the eye"
+    ]
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So the Eiffel Tower is never completely still. Follow for the next fact.",
+   "head": "NEVER STILL",
+   "hl": [
+    "STILL"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "@eiffel"
+    ]
+   }
+  }
+ ]
+}

@@ -8,6 +8,6 @@
 6. A day on Venus is longer than its year (done: #004, ready Dec 25)
 7. Sharks are older than trees (done: #007, ready Dec 27)
 8. Bananas are berries, strawberries are not (done: #006, ready Dec 27)
-9. The Eiffel Tower grows up to 15 cm in summer
+9. The Eiffel Tower leans away from the Sun; its top traces a ~15 cm circle (done: #009, ready Dec 28; the "grows 15 cm" claim is a myth, official site says a few mm)
 10. Why chili peppers burn us but not birds
 11. Your body has about as many bacteria as human cells, not 10 to 1 (done: #008, ready Dec 27)
