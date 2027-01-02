@@ -11,3 +11,5 @@
 9. The Eiffel Tower leans away from the Sun; its top traces a ~15 cm circle (done: #009, ready Dec 28; the "grows 15 cm" claim is a myth, official site says a few mm)
 10. Why chili peppers burn us but not birds
 11. Your body has about as many bacteria as human cells, not 10 to 1 (done: #008, ready Dec 27)
+12. Flamingos hatch gray; the pink comes from carotenoids in their food (done: #010, ready Jan 2; Live Science + Science Focus)
+13. Lightning heats the air to about 30,000 °C, about 5 times the Sun's surface (done: #011, ready Jan 2; weather.gov + Science Focus)

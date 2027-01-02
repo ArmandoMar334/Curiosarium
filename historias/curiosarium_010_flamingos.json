@@ -1,0 +1,126 @@
+{
+ "id": "010",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #010",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "Flamingos aren't born pink.",
+   "head": "NOT BORN PINK",
+   "hl": [
+    "PINK"
+   ],
+   "bg": "#FF9CC2",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦩",
+     "❌"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "The chicks hatch with gray feathers.",
+   "head": "BORN GRAY",
+   "hl": [
+    "GRAY"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "card",
+    "title": "GRAY",
+    "sub": "straight out of the egg",
+    "e": "🐣",
+    "chips": [
+     "gray feathers"
+    ]
+   }
+  },
+  {
+   "text": "The pink comes from what they eat: algae and tiny shrimp full of pigments called carotenoids.",
+   "head": "THEY EAT THE PINK",
+   "hl": [
+    "EAT"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "card",
+    "title": "CAROTENOIDS",
+    "sub": "pigments from their food",
+    "e": "🦐",
+    "chips": [
+     "algae",
+     "shrimp"
+    ]
+   }
+  },
+  {
+   "text": "Their bodies pull those pigments out of the food and store them in new feathers.",
+   "head": "INTO THE FEATHERS",
+   "hl": [
+    "FEATHERS"
+   ],
+   "bg": "#7CF2C9",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦩",
+     "🪶"
+    ],
+    "label": "new feathers"
+   }
+  },
+  {
+   "text": "The more pigment they eat, the stronger the color, from pale pink to red.",
+   "head": "PINK TO RED",
+   "hl": [
+    "RED"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "card",
+    "title": "PINK → RED",
+    "sub": "depends on how much they eat",
+    "e": "🎨",
+    "chips": [
+     "pale",
+     "bright"
+    ]
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "And if they stop eating it, their new feathers come in paler and paler.",
+   "head": "THEY FADE",
+   "hl": [
+    "FADE"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🦩",
+     "📉"
+    ],
+    "label": "paler"
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "A flamingo literally is what it eats. Follow for the next fact.",
+   "head": "WHAT IT EATS",
+   "hl": [
+    "EATS"
+   ],
+   "bg": "#FF9CC2",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "🦩"
+    ]
+   }
+  }
+ ]
+}

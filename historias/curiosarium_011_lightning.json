@@ -1,0 +1,115 @@
+{
+ "id": "011",
+ "lang": "en",
+ "brand": "CURIOSARIUM",
+ "tag": "FACT #011",
+ "beats": [
+  {
+   "tag": "[excited]",
+   "text": "A bolt of lightning is hotter than the surface of the Sun.",
+   "head": "HOTTER THAN THE SUN",
+   "hl": [
+    "SUN"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "⚡",
+     "☀️"
+    ]
+   }
+  },
+  {
+   "tag": "[curious]",
+   "text": "When it strikes, it heats the air around it to about thirty thousand degrees Celsius.",
+   "head": "30,000 °C",
+   "hl": [
+    "30,000"
+   ],
+   "bg": "#FF6B6B",
+   "vis": {
+    "type": "card",
+    "title": "30,000 °C",
+    "sub": "the air around a bolt",
+    "e": "⚡",
+    "chips": [
+     "in an instant"
+    ]
+   }
+  },
+  {
+   "text": "That's about five times hotter than the surface of the Sun.",
+   "head": "5 TIMES THE SUN",
+   "hl": [
+    "5"
+   ],
+   "bg": "#FFB86B",
+   "vis": {
+    "type": "bars",
+    "unit": "x",
+    "items": [
+     {
+      "label": "SUN",
+      "v": 1,
+      "e": "☀️",
+      "c": "#fff"
+     },
+     {
+      "label": "LIGHTNING",
+      "v": 5,
+      "e": "⚡",
+      "c": "#FF9CC2"
+     }
+    ]
+   }
+  },
+  {
+   "text": "And it all happens in an instant, in one streak of light across the sky.",
+   "head": "IN AN INSTANT",
+   "hl": [
+    "INSTANT"
+   ],
+   "bg": "#C3A6FF",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🌩️",
+     "⏱️"
+    ]
+   }
+  },
+  {
+   "tag": "[amazed]",
+   "text": "That's why, when thunder roars, the safest place is indoors.",
+   "head": "GO INDOORS",
+   "hl": [
+    "INDOORS"
+   ],
+   "bg": "#4CC9F0",
+   "vis": {
+    "type": "emoji",
+    "e": [
+     "🏠",
+     "⛈️"
+    ],
+    "label": "thunder means inside"
+   }
+  },
+  {
+   "tag": "[excited]",
+   "text": "So next storm, remember there's something up there hotter than the Sun. Follow for the next fact.",
+   "head": "HOTTER THAN THE SUN",
+   "hl": [
+    "SUN"
+   ],
+   "bg": "#FFD23F",
+   "vis": {
+    "type": "axolotl",
+    "emoji": [
+     "⚡"
+    ]
+   }
+  }
+ ]
+}
